@@ -97,28 +97,47 @@
 			
       <div class="banner-text">
         <p class="title">Notivo menghargai privasi Anda</p>
-        <p class="updated">Terakhir diperbarui: 19 Juni 2026</p>
+        <p class="updated">Terakhir diperbarui: 30 Juli 2026</p>
       </div>
     </div>
+		
+		 <p>Selamat datang di Aplikasi NOTIVO. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda ketika 	menggunakan aplikasi Notivo ("Aplikasi") yang tersedia di Google Play Store.</p>
+     <p>Dengan menggunakan Aplikasi ini, Anda menyetujui praktik yang dijelaskan dalam Kebijakan Privasi ini. Jika Anda tidak menyetujui kebijakan ini, mohon untuk berhenti menggunakan Aplikasi.</p>
 
     <section class="policy-section">
-      <h2>1. Data yang Kami Kumpulkan</h2>
-      <p>Notivo menyimpan seluruh data Anda (nota, pelanggan, produk, profil toko) secara lokal di perangkat Anda menggunakan database internal aplikasi. Kami TIDAK mengirim data ini ke server kami atau pihak ketiga manapun.
-
-Data yang disimpan secara lokal meliputi:
-• Nama, nomor WhatsApp, alamat pelanggan
-• Daftar produk dan harga
-• Riwayat nota dan transaksi
-• Profil toko (nama, alamat, logo, info rekening)</p>
-    </section>
+      <h2>1.1. Data yang Anda Berikan</h3></h2>
+      <p>Semua data ini disimpan secara lokal di perangkat Anda menggunakan database SQLite. Kami tidak mengirimkan data ini ke server eksternal manapun. 
+        Segala penyalahgunaan atau kesalahan data sepenuhnya menjadi tanggung jawab pengguna.
+			Data yang disimpan secara lokal meliputi:
+			• Nama, nomor WhatsApp, alamat pelanggan
+			• Data produk dan harga
+			• Riwayat nota dan transaksi ( stok, kas )
+			• Profil toko ( nama, alamat, e-mail. info rekening )
+			<p>Logo toko ( opsional ) : gambar yang Anda pilih dari galeri 
+      disimpan lokal di perangkat Anda dan digunakan hanya untuk keperluan cetak nota dan label kirim. 
+			Kami tidak mengunggah gambar ini ke server manapun</p>
+			
+			<h3>1.2 Akses Galeri / Foto (Opsional)</h3>
+			"Aplikasi meminta izin akses galeri perangkat Anda ( READ_MEDIA_IMAGES pada Android 13 ke atas, atau READ_EXTERNAL_STORAGE pada versi Android lebih lama ) hanya ketika Anda secara aktif memilih fitur unggah logo toko. Gambar yang Anda pilih disimpan lokal di perangkat dan digunakan hanya untuk keperluan cetak nota dan label. Kami tidak mengunggah, menyalin, atau mengirimkan gambar ini ke server manapun.
+			</section>
 
     <section class="policy-section">
       <h2>2. Izin Aplikasi (Permissions)</h2>
       <p>Notivo meminta izin berikut, hanya digunakan untuk fitur yang relevan dan tidak pernah dikirim ke server:
 
-• Kontak — untuk impor nama &amp; nomor pelanggan ke aplikasi agar Anda tidak perlu mengetik manual. Data kontak tidak disalin keluar dari aplikasi.
-• Bluetooth &amp; Lokasi — diperlukan sistem Android untuk memindai printer thermal Bluetooth di sekitar Anda. Notivo tidak melacak lokasi Anda.
-• Penyimpanan — untuk menyimpan file PDF nota dan label kirim ke perangkat Anda.</p>
+				• Kontak — untuk impor nama &amp; nomor pelanggan ke aplikasi agar Anda tidak perlu mengetik manual. 
+						Aplikasi meminta izin akses kontak perangkat Anda hanya ketika Anda secara aktif memilih fitur "Import dari Kontak". Kami hanya membaca kontak yang Anda pilih untuk diimpor.
+						Jika data yang Anda import kemudian Anda simpan sebagai data pelanggan maka itu tersimpan lokal di perangkat Anda dan hanya digunakan untuk keperluan cetak nota dan label kirim di aplikasi Notivo.
+						Data tersebut tidak disalin atau dikirimkan ke server eksternal manapun. Kami juga tidak menyalin, menyimpan, atau mengirimkan seluruh daftar kontak Anda.
+				• Bluetooth &amp; Lokasi — diperlukan sistem Android untuk memindai printer thermal Bluetooth di sekitar Anda. Notivo tidak melacak lokasi Anda.
+					Aplikasi memerlukan akses Bluetooth untuk terhubung ke printer thermal Bluetooth. Data yang diakses:
+                <ul>
+                 <li>Daftar perangkat Bluetooth yang telah dipasangkan ( paired ) di perangkat Anda</li>
+                 <li>Nama dan alamat MAC printer yang dipilih</li>
+                 </ul>
+          Informasi ini hanya digunakan untuk keperluan koneksi printer dan tidak dikirimkan ke pihak ketiga.
+				<li>	
+				• Penyimpanan — untuk menyimpan file PDF nota dan label kirim ke perangkat Anda.</l></p>
     </section>
 
     <section class="policy-section">
@@ -128,36 +147,73 @@ Data yang disimpan secara lokal meliputi:
 
     <section class="policy-section">
       <h2>4. Iklan (Versi Gratis)</h2>
-      <p>Versi gratis Notivo menampilkan iklan banner dan iklan interstitial menggunakan layanan pihak ketiga (Google AdMob). Layanan ini dapat mengumpulkan identifier perangkat (advertising ID) untuk menampilkan iklan yang relevan, sesuai kebijakan privasi Google AdMob. Upgrade ke Notivo Pro akan menghilangkan semua iklan.</p>
+             <p>Versi gratis menampilkan iklan melalui Google AdMob yang dapat mengumpulkan :</p>
+                <ul>
+                <li>Advertising ID ( ID Iklan perangkat )</li>
+                <li>Informasi perangkat ( model, OS, bahasa )</li>
+                <li>Data penggunaan aplikasi untuk penargetan iklan</li>
+                </ul>
+            <p>Data ini dikelola sepenuhnya oleh Google sesuai kebijakan privasi Google : <a href="https://policies.google.com/privacy"> policies.google.com/privacy</a></p>
+            <p>Pengguna versi Pro tidak dikenakan pengumpulan data iklan.</p>
+            </p>
+
     </section>
 
     <section class="policy-section">
       <h2>5. Pembelian Dalam Aplikasi</h2>
-      <p>Notivo Pro (Rp 55.000, sekali bayar) diproses melalui Google Play Billing. Kami tidak menyimpan atau memiliki akses ke informasi kartu/metode pembayaran Anda — seluruh proses pembayaran ditangani oleh Google Play.</p>
+      <p>Notivo Pro ( Rp 55.000, sekali bayar ) diproses melalui Google Play Billing. Kami tidak menyimpan atau memiliki akses ke informasi kartu/metode pembayaran Anda — seluruh proses pembayaran ditangani oleh Google Play.</p>
+    </section>
+
+		<h2>6. Penyimpanan dan Keamanan Data</h2>
+        <p>Seluruh data pengguna ( toko, pelanggan, label, nota, stok, dan kas ) disimpan secara lokal di perangkat Anda menggunakan SQLite database.
+        <p>Data disimpan selama Aplikasi terinstall di perangkat Anda. 
+           Uninstall Aplikasi akan menghapus seluruh data secara permanen. 
+           Kami tidak memiliki akses untuk memulihkan data yang telah dihapus.</p> Data ini :
+        <ul>
+            <li>Tidak diunggah ke server cloud manapun</li>
+            <li>Tidak dibagikan kepada pihak ketiga</li>
+            <li>Akan terhapus jika Aplikasi diuninstall dari perangkat</li>
+            <li>Tidak di-backup secara otomatis oleh kami</li>
+        </ul>
+    </p>
+
+    <h2>6. Berbagi Data dengan Pihak Ketiga</h2>
+    <p>Kami tidak menjual, memperdagangkan, atau membagikan informasi pribadi Anda kepada pihak ketiga, kecuali :
+            <ul>
+                <li>Google Play Billing — untuk memproses pembelian In-App Purchase</li>
+                <li>Google AdMob — untuk menayangkan iklan pada versi gratis</li>
+                <li>Kewajiban hukum — jika diwajibkan oleh hukum yang berlaku di Indonesia</li>
+            </ul>
+    </p>
+
+    <h2>7. Penggunaan yang Dapat Diterima & Batasan Tanggung Jawab</h2>
+    <p>Aplikasi ini dirancang semata-mata untuk membuat nota digital, mencetak label pengiriman dan pengantaran yang sah serta mengelola data stok dan kas.</p>
+    <p>Pengguna sepenuhnya bertanggung jawab atas informasi yang dimasukkan ke dalam aplikasi.</p>
+    <p>Kami melarang keras penggunaan aplikasi ini untuk kegiatan penipuan, pengiriman ilegal, atau pembuatan nota dan label kirim yang menyesatkan.</p>
+    <p>Kami tidak bertanggung jawab atas penyalahgunaan, sengketa hukum, atau kerusakan yang diakibatkan oleh penggunaan nota atau label yang dihasilkan secara tidak sah atau melanggar hukum.</p>
+
+    <section class="policy-section">
+      <h2>8. Keamanan Data</h2>
+      <p>Karena seluruh data disimpan secara lokal di perangkat Anda, keamanan data bergantung pada keamanan perangkat itu sendiri (kunci layar, enkripsi perangkat). Kami sarankan mengaktifkan kunci layar pada HP Anda. Fitur backup &amp; restore ( Pro ) memungkinkan Anda menyimpan salinan data secara manual ke penyimpanan pilihan Anda sendiri.</p>
     </section>
 
     <section class="policy-section">
-      <h2>6. Keamanan Data</h2>
-      <p>Karena seluruh data disimpan secara lokal di perangkat Anda, keamanan data bergantung pada keamanan perangkat itu sendiri (kunci layar, enkripsi perangkat). Kami sarankan mengaktifkan kunci layar pada HP Anda. Fitur backup &amp; restore (Pro) memungkinkan Anda menyimpan salinan data secara manual ke penyimpanan pilihan Anda sendiri.</p>
+      <h2>9. Hak Anda</h2>
+      <p>Karena data tersimpan lokal, Anda memiliki kendali penuh, Anda dapat menghapus data pelanggan, produk, atau nota kapan saja dari dalam aplikasi. Uninstall aplikasi akan menghapus seluruh data lokal secara permanen kecuali Anda telah membuat backup terlebih dahulu.</p>
     </section>
 
     <section class="policy-section">
-      <h2>7. Hak Anda</h2>
-      <p>Karena data tersimpan lokal, Anda memiliki kendali penuh: Anda dapat menghapus pelanggan, produk, atau nota kapan saja dari dalam aplikasi. Uninstall aplikasi akan menghapus seluruh data lokal secara permanen kecuali Anda telah membuat backup terlebih dahulu.</p>
+      <h2>10. Anak di Bawah Umur</h2>
+      <p>Notivo ditujukan untuk pelaku usaha ( UMKM ) berusia 18 tahun ke atas dan tidak ditujukan untuk anak-anak.</p>
     </section>
 
     <section class="policy-section">
-      <h2>8. Anak di Bawah Umur</h2>
-      <p>Notivo ditujukan untuk pelaku usaha (UMKM) berusia 18 tahun ke atas dan tidak ditujukan untuk anak-anak.</p>
-    </section>
-
-    <section class="policy-section">
-      <h2>9. Perubahan Kebijakan</h2>
+      <h2>11. Perubahan Kebijakan</h2>
       <p>Kami dapat memperbarui kebijakan privasi ini dari waktu ke waktu. Perubahan akan ditampilkan di halaman ini dengan tanggal pembaruan yang baru.</p>
     </section>
 
     <section class="policy-section">
-      <h2>10. Kontak</h2>
+      <h2>12. Kontak</h2>
       <p>Jika ada pertanyaan mengenai kebijakan privasi ini, silakan hubungi kami di aurumvireo@gmail.com atau Google Play Store app page.</p>
     </section>
 
